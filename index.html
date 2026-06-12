@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMIÈRE — The Art of Glow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav id="mainNav">
+  <a href="#" class="logo">L U M I <span>È</span> R E</a>
+  <div class="nav-links">
+    <a href="#" class="active">Home</a>
+    <a href="#philosophy">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <button class="nav-cart" aria-label="Cart">
+    <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg>
+  </button>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-product">
+    <img src="images/hero.jpg" alt="Luxury makeup products">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span>Est. 2024</span>
+      <div class="line"></div>
+      <span>The Art of Glow</span>
+    </div>
+    <h1 class="hero-title">Redefine Your<br><em>Radiance</em></h1>
+    <p class="hero-sub">Elevate your daily ritual with high-performance formulas curated for the modern minimalist. Luxury redefined through the lens of light.</p>
+    <div class="hero-cta">
+      <a href="#gallery" class="btn-primary">Shop the Collection</a>
+      <button class="btn-circle" aria-label="Explore">
+        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="hero-vertical">
+    <span>Luminous Collection</span>
+    <div class="vline"></div>
+  </div>
+</section>
+
+<!-- ── PHILOSOPHY ── -->
+<section class="philosophy" id="philosophy">
+  <div class="phil-image reveal">
+    <img src="images/portrait.jpg" alt="Natural beauty portrait">
+  </div>
+  <div class="phil-content reveal">
+    <p class="section-eyebrow">Our Philosophy</p>
+    <h2 class="section-title">Authenticity in<br><em>Every Stroke</em></h2>
+    <div class="title-rule"></div>
+    <p class="phil-text">At LUMIÈRE, we believe makeup should be an extension of your skincare, not a mask. Our formulas are meticulously crafted with botanical extracts and high-performance pigments to enhance your natural features.</p>
+    <blockquote class="phil-quote">"Luxury is not about excess; it's about intentionality. We create for the woman who finds power in her own skin."</blockquote>
+    <div class="phil-stats">
+      <div>
+        <div class="stat-val">100%</div>
+        <div class="stat-label">Vegan Formulas</div>
+      </div>
+      <div>
+        <div class="stat-val">48h</div>
+        <div class="stat-label">Performance</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section class="services-section" id="services">
+  <div class="services-header reveal">
+    <div>
+      <p class="section-eyebrow">Bespoke Artistry</p>
+      <h2 class="section-title" style="color:var(--burgundy-light)">Curated Beauty Services</h2>
+      <p style="font-size:0.78rem;color:var(--mid);margin-top:8px;max-width:420px;line-height:1.7">Experience the LUMIÈRE signature touch through our exclusive in-studio and digital services.</p>
+    </div>
+    <a href="#contact" class="contact-link">Contact Concierge &nbsp;→</a>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <svg class="service-icon" viewBox="0 0 36 36">
+        <path d="M18 4 L18 8 M14 6 L16 10 M22 6 L20 10"/>
+        <path d="M12 12 Q18 8 24 12 L26 28 Q18 32 10 28 Z"/>
+        <line x1="18" y1="8" x2="18" y2="12"/>
+      </svg>
+      <h3 class="service-name">Professional Makeup Artistry</h3>
+      <p class="service-desc">Expert application for events, editorials, or a personalized lesson in natural glow.</p>
+      <a href="#contact" class="service-cta">Book Artist</a>
+    </div>
+    <div class="service-card reveal">
+      <svg class="service-icon" viewBox="0 0 36 36">
+        <path d="M8 28 L20 16 M16 12 L24 20"/>
+        <path d="M22 8 L28 14 L26 16 L20 10 Z"/>
+        <circle cx="6" cy="30" r="2"/>
+        <path d="M15 5 L17 3 L19 5 L17 7 Z"/>
+        <path d="M27 17 L29 15 L31 17 L29 19 Z"/>
+      </svg>
+      <h3 class="service-name">Skincare Consultations</h3>
+      <p class="service-desc">A deep dive into your complexion to curate a skincare-first makeup regimen tailored to you.</p>
+      <a href="#contact" class="service-cta">Start Consultation</a>
+    </div>
+    <div class="service-card reveal">
+      <svg class="service-icon" viewBox="0 0 36 36">
+        <path d="M12 6 L8 12 L10 28 Q18 32 26 28 L28 12 L24 6 Q18 2 12 6 Z"/>
+        <path d="M13 8 Q18 5 23 8"/>
+        <line x1="18" y1="14" x2="18" y2="26"/>
+        <path d="M6 4 L8 2 L10 4 L8 6 Z"/>
+        <path d="M26 4 L28 2 L30 4 L28 6 Z"/>
+      </svg>
+      <h3 class="service-name">Bridal Packages</h3>
+      <p class="service-desc">Timeless, ethereal beauty services for the modern bride and her wedding party.</p>
+      <a href="#contact" class="service-cta">Inquire Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── GALLERY ── -->
+<section class="gallery-section" id="gallery">
+  <div class="gallery-header reveal">
+    <p class="section-eyebrow">The Gallery</p>
+    <h2 class="section-title" style="font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,2.5vw,2.2rem);font-weight:300">
+      Artistry <em style="font-style:italic;color:var(--burgundy)">&amp; Inspiration</em>
+    </h2>
+    <div class="title-rule"></div>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item">
+      <img src="images/gallery-eye.jpg" alt="Copper glow eye makeup">
+      <div class="gallery-label">Copper Glow — Eyes &amp; Light</div>
+    </div>
+    <div class="gallery-item">
+      <img src="images/gallery-dark.jpg" alt="Bold dark makeup editorial">
+      <div class="gallery-label">Velvet Lips — Signature Series</div>
+    </div>
+    <div class="gallery-item">
+      <img src="images/gallery-dewy.jpg" alt="Dewy foundation serum">
+      <span class="gallery-caption">The Dewy Prep</span>
+      <div class="gallery-label">Complexion — Signature Series</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<div class="contact-wrapper">
+  <div class="contact-section" id="contact">
+    <div class="contact-info reveal">
+      <p class="section-eyebrow">Contact Us</p>
+      <h2 class="section-title">We'd Love to<br><em>Hear From You</em></h2>
+      <div class="title-rule"></div>
+      <div class="contact-detail">
+        <div class="contact-detail-line"></div>
+        <div>
+          <div class="contact-detail-type">Email</div>
+          <div class="contact-detail-val">concierge@lumiereluxe.com</div>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-line"></div>
+        <div>
+          <div class="contact-detail-type">Atelier</div>
+          <div class="contact-detail-val">742 Maison Avenue, New York, NY</div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form reveal">
+      <div class="form-group">
+        <label class="form-label">Your Name</label>
+        <input class="form-input" type="text" placeholder="Full name">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Email Address</label>
+        <input class="form-input" type="email" placeholder="your@email.com">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Inquiry Type</label>
+        <div class="form-select-wrap">
+          <select class="form-select">
+            <option>General Inquiry</option>
+            <option>Book a Service</option>
+            <option>Bridal Package</option>
+            <option>Press &amp; Media</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message</label>
+        <textarea class="form-textarea" placeholder="How can we help you?"></textarea>
+      </div>
+      <button class="btn-submit">Send Message</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="footer-logo">L U M I È R E</span>
+      <p class="footer-tagline">Elevating beauty through intentional design and professional-grade formulations.</p>
+      <div class="footer-socials">
+        <button class="social-btn" aria-label="Website">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        </button>
+        <button class="social-btn" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </button>
+        <button class="social-btn" aria-label="Email">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </button>
+      </div>
+    </div>
+    <div>
+      <p class="footer-col-title">Explore</p>
+      <ul class="footer-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#philosophy">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Collections</p>
+      <ul class="footer-links">
+        <li><a href="#">Signature Series</a></li>
+        <li><a href="#">Complexion</a></li>
+        <li><a href="#">Eyes &amp; Light</a></li>
+        <li><a href="#">Velvet Lips</a></li>
+      </ul>
+    </div>
+    <div class="footer-newsletter">
+      <p class="footer-col-title">Newsletter</p>
+      <p class="newsletter-text">Join our inner circle for exclusive artistic insights.</p>
+      <div class="newsletter-form">
+        <input class="newsletter-input" type="email" placeholder="Email Address">
+        <button class="newsletter-btn" aria-label="Subscribe">
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2024 Lumière Luxe. All rights reserved.</p>
+    <div class="footer-legal">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">English (US)</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Navbar scroll effect
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
